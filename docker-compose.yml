@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  rustsc:
+    build: .
+    container_name: rustsc-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./instances:/app/instances

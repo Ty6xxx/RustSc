@@ -1,0 +1,28 @@
+{
+  "name": "rustsc",
+  "version": "1.0.0",
+  "description": "A Rust+ Companion Discord Bot for the game Rust - server monitoring, smart devices, team management, and more",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "lint": "eslint src/**/*.ts"
+  },
+  "keywords": ["rust", "rustplus", "discord", "bot", "gaming"],
+  "license": "MIT",
+  "dependencies": {
+    "@liamcottle/rustplus.js": "github:liamcottle/rustplus.js",
+    "discord.js": "^14.14.1",
+    "axios": "^1.6.5",
+    "winston": "^3.11.0",
+    "jimp": "^0.22.12",
+    "dotenv": "^16.3.1",
+    "translate": "^3.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.11.5"
+  }
+}
